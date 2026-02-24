@@ -1,0 +1,13 @@
+aws_snowflake_project:
+  outputs:
+    dev:
+      account: CMFMCLG-GF46232
+      database: AIRBNB
+      password: Dbtsathish@123
+      role: ACCOUNTADMIN
+      schema: dbt_shema
+      threads: 1
+      type: snowflake
+      user: CHETLAS
+      warehouse: COMPUTE_WH
+  target: dev
